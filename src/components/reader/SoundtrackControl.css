@@ -1,0 +1,36 @@
+/* Book Soundtrack: play/pause and volume in the reader's header (SoundtrackControl.tsx). */
+
+.soundtrack-control {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.soundtrack-volume-popover {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+}
+
+.soundtrack-volume-popover input[type="range"] {
+  width: 120px;
+  accent-color: var(--accent-color);
+}
+
+.soundtrack-volume-value {
+  min-width: 2.5ch;
+  font-size: 12px;
+  color: var(--text-secondary);
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}

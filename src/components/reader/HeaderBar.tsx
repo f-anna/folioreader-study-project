@@ -1,6 +1,7 @@
 import { ArrowLeft, ArrowRight, Library, PanelLeft, Sliders } from "lucide-react";
 import React from "react";
 import { useTranslation } from "../../i18n";
+import { SoundtrackControl } from "./SoundtrackControl";
 
 interface HeaderBarProps {
   onBackToLibrary: () => void;
@@ -112,6 +113,7 @@ export const HeaderBar: React.FC<HeaderBarProps> = ({
 
       {/* Right Header Actions */}
       <div className="header-right-actions">
+        <SoundtrackControl />
         {onToggleSettings && (
           <button
             type="button"
